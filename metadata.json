@@ -1,6 +1,0 @@
-{
-  "name": "Daily Compass",
-  "description": "A smart personal journal, habit, and mood tracker with Gemini AI feedback for daily reflections and mindfulness insights.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
